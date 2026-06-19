@@ -1,0 +1,40 @@
+{
+    "Bash Learning Script": {
+        "scope": "shellscript",
+        "prefix": "learnbash",
+        "body": [
+            "#!/usr/bin/env bash",
+            "",
+            "# ============================================================",
+            "# File    : ${TM_FILENAME}",
+            "# Module  : $1",
+            "# Topic   : $2",
+            "# Purpose : $3",
+            "# ============================================================",
+            "",
+            "set -u",
+            "",
+            "echo \"============================================================\"",
+            "echo \"MODULE : $1\"",
+            "echo \"TOPIC  : $2\"",
+            "echo \"============================================================\"",
+            "echo",
+            "",
+            "echo \"[Penjelasan]\"",
+            "echo \"$3\"",
+            "echo",
+            "",
+            "echo \"[Command yang dijalankan]\"",
+            "echo \"$4\"",
+            "echo",
+            "",
+            "echo \"[Output]\"",
+            "$4",
+            "",
+            "echo",
+            "echo \"[Catatan]\"",
+            "echo \"$5\""
+        ],
+        "description": "Template file belajar Bash/Linux command"
+    }
+}
